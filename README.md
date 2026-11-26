@@ -1,9 +1,8 @@
-# Meus Projetos — Estudos e Experimentos em Dados
+# Experimentos Individuais — Estudos e Laboratório em Dados
 
 Repositório que reúne estudos, scripts e experimentos em Análise de Dados, Python, R e Machine
 Learning, organizados por domínio. Funciona como um laboratório pessoal: da raspagem de dados e
-análise estatística a modelos de Machine Learning e aplicações web, mostrando a amplitude técnica por
-trás dos projetos de portfólio.
+análise estatística a modelos de Machine Learning e aplicações web, funcionando como vitrine de experimentos individuais e laboratório técnico.
 
 > **Nota de confidencialidade:** os dados presentes neste repositório são fictícios ou públicos,
 > usados apenas para estudo e demonstração. Nenhum dado real, credencial ou informação de terceiros
