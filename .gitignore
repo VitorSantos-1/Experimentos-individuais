@@ -1,30 +1,27 @@
-# Environments
-.env
-.venv
-env
-venv
-ENV
+# Arquivos grandes (CSVs do Portal da Transparencia: 95-465 MB)
+cursos/analise-viagens-publicas-2023/banco/*.csv
+*.zip
+*.rar
+*.7z
 
-env.bak/
-venv.bak/
-.github/.venv
-python-embed/
-
-# Python
+# Ambientes e caches Python / Jupyter / R
 __pycache__/
-*.py[cod]
-*$py.class
-*.so
+*.pyc
+*.pyo
+.venv/
+venv/
+.ipynb_checkpoints/
+.RData
+.Rhistory
+.Rproj.user/
 
-# Jupyter
-.ipynb_checkpoints
-
-# VSCode
+# Ferramentas de IDE / agentes
+.claude/
+.claude-flow/
 .vscode/
+.idea/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Other
+# Segredos e logs
+.env
+.env.*
 *.log
