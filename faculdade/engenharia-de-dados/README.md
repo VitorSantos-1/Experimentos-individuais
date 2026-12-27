@@ -1,32 +1,35 @@
-# Engenharia de Dados — ETL vs. ELT
+# Engenharia de Dados — ETL vs. ELT na Prática
 
-Experimento prático comparando as duas principais arquiteturas de movimentação e transformação de dados em pipelines analíticos e Data Warehouses modernos.
+Experimento prático comparando as duas principais arquiteturas de ingestão, movimentação e transformação de dados em pipelines analíticos e Data Warehouses modernos.
 
 ---
 
-## Contexto Arquitetural
+## Visão Geral & Contexto Arquitetural
 
-A escolha entre **ETL (Extract, Transform, Load)** e **ELT (Extract, Load, Transform)** impacta diretamente latência de ingestão, custo computacional, governança e flexibilidade de reprocessamento:
+A escolha entre **ETL (Extract, Transform, Load)** e **ELT (Extract, Load, Transform)** define onde o processamento pesado acontece, quanto custa manter a esteira e quão rápido o dado bruto fica disponível para auditoria ou reprocessamento:
+
+- **ETL (Transforma antes de carregar):** ideal quando há restrições rígidas de privacidade/anonimização antes da persistência ou quando o banco de destino tem recursos computacionais limitados.
+- **ELT (Carrega bruto e transforma no destino):** padrão dominante em arquiteturas analíticas modernas (Data Lakes / Cloud Data Warehouses), permitindo preservar o dado bruto (*raw*) e evoluir regras de negócio sem perder histórico.
 
 ```mermaid
 flowchart LR
-    subgraph ETL["Fluxo ETL (Transforma antes de carregar)"]
-        E1["Extração"] --> T1["Transformação em Memória/Staging"] --> L1["Carga no DW"]
+    subgraph ETL["Fluxo ETL (Transforma em Staging/Memória)"]
+        E1["Extração"] --> T1["Limpeza & Regras em Python"] --> L1["Carga Estruturada no DW"]
     end
-    subgraph ELT["Fluxo ELT (Carrega bruto e transforma no destino)"]
-        E2["Extração"] --> L2["Carga Bruta (Raw/Lake)"] --> T2["Transformação no DW/Engine"]
+    subgraph ELT["Fluxo ELT (Transforma no Destino)"]
+        E2["Extração"] --> L2["Carga Bruta (Raw Layer)"] --> T2["Transformação Analítica no DW"]
     end
 ```
 
 ---
 
-## Conteúdo do Notebook
+## Conteúdo do Experimento (`ETL_vs_ELT.ipynb`)
 
-- **`ETL_vs_ELT.ipynb`** (11 células — `pandas`, `numpy`, `time`, `matplotlib`):
-  1. **Extração dos dados** simulando volume transacional.
-  2. **Implementação ETL:** aplica limpeza, regras e agregações antes da carga final, medindo tempo e perfil de execução.
-  3. **Implementação ELT:** realiza a carga direta da camada bruta e executa as transformações após a persistência.
-  4. **Comparativo:** análise visual e prática de prós, contras e cenários ideais de adoção.
+Notebook estruturado em **11 células** (`pandas`, `numpy`, `time`, `matplotlib`):
+1. **Extração dos dados:** geração/leitura de registros transacionais simulados.
+2. **Pipeline ETL:** aplica limpeza, padronização e agregações em memória antes da gravação final, cronometrando o tempo de processamento.
+3. **Pipeline ELT:** persiste a camada bruta primeiro e executa as transformações após a carga, comparando tempos e comportamento.
+4. **Análise Comparativa:** visualização dos resultados e síntese dos trade-offs arquiteturais.
 
 ---
 

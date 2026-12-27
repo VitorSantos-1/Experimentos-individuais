@@ -4,27 +4,27 @@ Coletânea de **5 scripts Python comentados passo a passo** que traduzem os pila
 
 ---
 
-## Visão Geral
+## Visão Geral & Abordagem Pedagógica
 
-Cada script parte do princípio *"um número, uma conta e o que ela significa para o negócio"*, evitando formalismo isolado e conectando diretamente operações matemáticas a métricas comerciais, segmentação de dados, representação vetorial e otimização de modelos.
+Muitos profissionais encontram barreira na matemática para Ciência de Dados porque ela costuma ser ensinada de forma abstrata e desconectada do código. Cada script deste módulo adota o princípio *"um número, uma conta e o que ela significa para o negócio"*, conectando diretamente conceitos matemáticos a problemas reais de **métricas comerciais, filtragem SQL, álgebra de features e otimização de modelos**.
 
 ---
 
 ## Scripts do Módulo
 
-| Arquivo | Linhas | Tema Central | Aplicações em Dados & Negócio |
+| Arquivo | Linhas | Tema Central | Conexão Direta com Dados, BI & ML |
 | :--- | :---: | :--- | :--- |
-| `1_aritmetica.py` | 154 | Aritmética aplicada, potências, raízes e logaritmos (`math`) | Crescimento percentual, variações, escalas logarítmicas e indicadores |
-| `2_conjuntos_e_logica.py` | 115 | Teoria dos conjuntos (união, interseção, diferença) e lógica booleana | Filtros de audiência, regras de negócio, SQL `JOIN`/`EXCEPT` e segmentação |
-| `3_vetores_e_matrizes.py` | 144 | Álgebra linear introdutória: vetores, produto escalar e matrizes | Representação tabular de features, similaridade e transformações |
-| `4_funcoes.py` | 162 | Funções lineares, quadráticas, exponenciais e composição | Modelagem de relações entre variáveis, curvas de custo e receita |
-| `5_limites_e_derivadas.py` | 140 | Noção intuitiva e numérica de limites, taxas de variação e derivadas | Base do Gradiente Descendente e otimização de funções de perda em ML |
+| `1_aritmetica.py` | 154 | Aritmética aplicada, potências, raízes, razão/proporção e logaritmos (`math`) | Variação percentual (YoY/MoM), juros/projeções, escalas logarítmicas para normalização de dados assimétricos |
+| `2_conjuntos_e_logica.py` | 115 | Teoria dos conjuntos (união, interseção, diferença, subconjuntos) e lógica booleana | Filtros de segmentação de clientes, regras de negócio e equivalência direta com `INNER/LEFT/EXCEPT JOIN` em SQL |
+| `3_vetores_e_matrizes.py` | 144 | Álgebra linear introdutória: vetores, operações elemento a elemento, produto escalar e matrizes | Representação de linhas e features em DataFrames, similaridade entre perfis e transformações lineares |
+| `4_funcoes.py` | 162 | Funções lineares, quadráticas, exponenciais, domínio/imagem e composição | Modelagem de relações entre preço/demanda, curvas de custo e funções de ativação em redes neurais |
+| `5_limites_e_derivadas.py` | 140 | Noção intuitiva e numérica de limites, taxas de variação instantânea e derivadas | Base matemática do **Gradiente Descendente** para minimizar funções de erro durante o treinamento de modelos de ML |
 
 ---
 
 ## Como Executar
 
-Os scripts utilizam apenas Python padrão (`math`), sem necessidade de dependências externas:
+Todos os scripts utilizam exclusivamente a biblioteca padrão do Python (`math`), podendo ser executados imediatamente em qualquer ambiente:
 
 ```bash
 python 1_aritmetica.py

@@ -1,32 +1,40 @@
 # Experimentos Individuais — Laboratório de Estudos, Ciência de Dados & Protótipos
 
-Repositório que centraliza estudos aplicados, trilhas de formação acadêmica, experimentos exploratórios e protótipos funcionais em **Python**, **R**, **Estatística Inferencial**, **Engenharia de Dados**, **Inteligência Artificial** e **Machine Learning**.
+Repositório que centraliza estudos aplicados, trilhas de formação acadêmica, experimentos exploratórios e protótipos funcionais em **Python**, **R**, **Estatística Inferencial**, **Engenharia de Dados**, **Inteligência Artificial** e **Machine Learning**. Funciona como o laboratório técnico de pesquisa e desenvolvimento que sustenta os projetos de produção do portfólio.
 
-> **Nota de confidencialidade:** todas as bases de dados versionadas neste repositório são públicas (Portal da Transparência, dados acadêmicos clássicos, preços de combustíveis) ou sintéticas/anonimizadas para estudo. Nenhuma credencial ou base real de operação comercial foi incluída aqui.
+> **Nota de confidencialidade:** todas as bases de dados versionadas neste repositório são públicas (Portal da Transparência, datasets acadêmicos clássicos, preços regionais de combustíveis) ou sintéticas/anonimizadas para estudo. Nenhuma credencial, chave de API ou base real de operação comercial foi incluída aqui.
 
 ---
 
 ## Visão Geral
 
-Projetos de produção em Engenharia de Dados, BI e Aplicações Web não surgem do nada: eles se apoiam em experimentação contínua, validação matemática, domínio estatístico e provas de conceito rápidas.
+Soluções robustas de Engenharia de Dados, Business Intelligence e Aplicações Analíticas nascem de experimentação contínua, domínio estatístico e validação prática de algoritmos.
 
-O **Experimentos Individuais** funciona como a base técnica e o laboratório de P&D pessoal do portfólio. Em vez de manter cadernos e scripts dispersos em pastas isoladas, este repositório organiza toda a evolução técnica em **cinco trilhas temáticas**, documentando o contexto, a abordagem matemática/computacional e as bibliotecas utilizadas em cada experimento.
+O **Experimentos Individuais** consolida essa jornada em **cinco trilhas temáticas independentes e navegáveis**, cobrindo desde a lógica de programação e matemática aplicada até modelos de Machine Learning, redes neurais em TensorFlow/PyTorch, inferência estatística em R e aplicações de NLP com BERT.
 
 ---
 
 ## Contexto e Propósito do Laboratório
 
-Durante a jornada entre a operação administrativa/comercial e a especialização em **Ciência de Dados e Engenharia de Dados**, centenas de exercícios, análises exploratórias, simulações estatísticas e protótipos de modelos preditivos são construídos.
+Durante a evolução entre a atuação analítica no varejo e a especialização em **Ciência de Dados e Engenharia de Dados**, centenas de cadernos Jupyter, simulações estatísticas e scripts de prova de conceito são produzidos.
 
-Quando esse acervo fica espalhado sem estrutura, perde-se rastreabilidade, reprodutibilidade e clareza técnica. A organização deste repositório transforma esses estudos em **ativos técnicos auditáveis**, mostrando na prática como os fundamentos (álgebra, cálculo, probabilidade, estatística e lógica de programação) se conectam diretamente a pipelines ETL, modelos de ML/Deep Learning e aplicações de NLP.
+Quando esse material permanece espalhado em pastas locais sem padronização, perde-se rastreabilidade, reprodutibilidade e clareza técnica. Ao estruturar este acervo com documentação detalhada por módulo, cada experimento passa a demonstrar **como a teoria se traduz em código limpo, análise estatística rigorosa e valor analítico**.
 
 ---
 
 ## O Problema que Resolve
 
-- **Dispersão de notebooks e scripts:** unifica cursos livres, disciplinas da faculdade, listas de prática em Python, análises em R e protótipos avulsos sob uma única arquitetura navegável.
-- **Lacuna entre teoria e prática:** conecta conceitos formais (Teorema de Bayes, PCA/SVD, backpropagation, testes de hipótese, lógica fuzzy) a implementações executáveis em código.
-- **Reprodutibilidade de experimentos:** padroniza nomes de arquivos, isola datasets gigantes no `.gitignore` com instruções claras de obtenção e documenta as dependências de cada trilha.
+- **Dispersão de estudos e provas de conceito:** unifica cursos livres, disciplinas da graduação, listas de prática em Python, análises em R e protótipos avulsos sob uma arquitetura única e coesa.
+- **Distância entre teoria acadêmica e aplicação prática:** conecta conceitos formais (Teorema de Bayes, PCA/SVD, retropropagação, testes de hipótese, lógica fuzzy) a implementações executáveis e comentadas.
+- **Reprodutibilidade de ambiente e dados:** padroniza nomenclaturas, isola datasets pesados no `.gitignore` com instruções objetivas de obtenção e documenta bibliotecas e fluxos de execução em cada pasta.
+
+---
+
+## Público e Como Navegar
+
+- **Recrutadores & Lideranças Técnicas:** podem inspecionar diretamente a profundidade técnica em estatística (`cursos/estatistica/`), modelagem de redes neurais (`faculdade/machine-learning/`) ou protótipos NLP (`scripts-python/`).
+- **Analistas & Estudantes:** encontram trilhas sequenciais comentadas do básico ao avançado em Python (`fundamentos-python/`), Matemática (`cursos/matematica-para-ciencia-de-dados/`) e R (`estudos-r/`).
+- **Conexão com Projetos de Produção:** experimentos aqui validados serviram de base conceitual para repositórios completos do portfólio, como [`etl-setorial-datawarehouse`](https://github.com/VitorSantos-1/etl-setorial-datawarehouse), [`analise-viagens-servidores-publicos`](https://github.com/VitorSantos-1/analise-viagens-servidores-publicos) e [`biblioteca_pandas`](https://github.com/VitorSantos-1/biblioteca_pandas).
 
 ---
 
@@ -34,9 +42,9 @@ Quando esse acervo fica espalhado sem estrutura, perde-se rastreabilidade, repro
 
 ```mermaid
 flowchart LR
-    A["1. Base Computacional & Matemática\nfundamentos-python/ · matematica-para-ciencia-de-dados/"] --> B["2. Estatística & Análise Exploratória\ncursos/estatistica/ · estudos-r/ · analise-exploratoria-de-dados/"]
-    B --> C["3. Engenharia & Dados Públicos\ncursos/analise-viagens-publicas-2023/ · engenharia-de-dados/"]
-    C --> D["4. IA, Machine Learning & Protótipos\ninteligencia-artificial/ · machine-learning/ · scripts-python/"]
+    A["1. Base Computacional & Matemática<br/>fundamentos-python e matematica-para-ciencia-de-dados"] --> B["2. Estatística & Análise Exploratória<br/>estatistica, estudos-r e analise-exploratoria"]
+    B --> C["3. Engenharia & Dados Públicos<br/>analise-viagens-publicas-2023 e engenharia-de-dados"]
+    C --> D["4. IA, Machine Learning & Protótipos<br/>inteligencia-artificial, machine-learning e scripts-python"]
 ```
 
 ---
@@ -45,10 +53,10 @@ flowchart LR
 
 | Trilha | Escopo & Propósito | Quantidade de Artefatos | Stack Principal | Acesso |
 | :--- | :--- | :--- | :--- | :---: |
-| **Cursos Livres** | Trilha aplicada de dados públicos, estatística inferencial e matemática para DS | 6 notebooks + 5 scripts `.py` | `Python` `Pandas` `SciPy` `Plotly` | [`cursos/`](./cursos/) |
+| **Cursos Livres** | Trilha aplicada de dados públicos, estatística inferencial e matemática para Data Science | 6 notebooks + 5 scripts `.py` | `Python` `Pandas` `SciPy` `Plotly` | [`cursos/`](./cursos/) |
 | **Faculdade (Ciência de Dados)** | Laboratórios de graduação em EDA, Engenharia de Dados, IA e ML/Deep Learning | 15 notebooks + 4 datasets | `Scikit-learn` `TensorFlow` `PyTorch` `Prince` | [`faculdade/`](./faculdade/) |
 | **Fundamentos Python & Dados** | Jornada progressiva do básico (tipos/loops) até Pandas, Seaborn, ML e casos de varejo | 20 notebooks | `Python` `Pandas` `Seaborn` `XGBoost` | [`fundamentos-python/`](./fundamentos-python/) |
-| **Estudos em R** | Simulações probabilísticas, amostragem, intervalos de confiança, testes de hipótese e trabalhos | 20 scripts `.R` / `.r` | `R` `dplyr` `ggplot2` `DescTools` | [`estudos-r/`](./estudos-r/) |
+| **Estudos em R** | Simulações probabilísticas, amostragem, FDP, intervalos de confiança, testes de hipótese e trabalhos | 20 scripts `.R` / `.r` | `R` `dplyr` `ggplot2` `DescTools` | [`estudos-r/`](./estudos-r/) |
 | **Scripts Python & NLP** | Protótipos funcionais: classificador de sentimentos com BERT (Streamlit) e automação RPA | 7 scripts `.py` | `Streamlit` `Transformers (BERT)` `PyAutoGUI` | [`scripts-python/`](./scripts-python/) |
 | **Bases Compartilhadas** | Datasets públicos leves e artefatos visuais de apoio (ex.: `datatran2024.csv`) | CSV + PNG | `CSV` `Matplotlib` | [`data/`](./data/) |
 

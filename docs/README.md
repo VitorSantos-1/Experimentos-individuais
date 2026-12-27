@@ -1,7 +1,8 @@
-# Documentos e Utilitários
+# Documentação Auxiliar (`docs/`)
 
-Pasta destinada para alocar documentos de referência e itens utilitários do sistema, tais como:
+Diretório reservado para anotações técnicas complementares, guias de referência e materiais de apoio do repositório **Experimentos Individuais**.
 
-*   **Logs**: Arquivos indicando falhas passadas, por exemplo problemas de instalação.
-*   **Ferramentas e Zips**: Contêineres utilitários soltos e arquivos embedados (Ex: `python-embed.zip`).
-*   **Documentação Auxiliar**: Outros markdowns não ligados estritamente aos repositórios versionados, como as anotações do n8n e prompts estendidos (`Antigravity.md`).
+## Conteúdo
+
+- `Antigravity.md` — notas e registros de configuração de ambiente.
+- `README.md` — índice desta pasta.
